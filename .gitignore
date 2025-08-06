@@ -1,0 +1,12 @@
+# Go build / dependency files
+bin/
+obj/
+vendor/
+
+# Environment files
+.env
+
+# IDE ve sistem dosyaları
+*.log
+.idea/
+.vscode/
